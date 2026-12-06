@@ -1,0 +1,22 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# Local database and backup
+db.sqlite3
+db_backup.sqlite3
+
+# Environment variables
+.env
+.env.*
+
+# Django
+media/
+staticfiles/
+/staticfiles/
+# Node
+node_modules/
+react-frontend/node_modules/
+react-frontend/build/
